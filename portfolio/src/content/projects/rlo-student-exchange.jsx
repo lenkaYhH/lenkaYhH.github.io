@@ -6,7 +6,7 @@ const BASE = import.meta.env.BASE_URL;
 export const meta = {
   slug: 'rlo-student-exchange',
   tier: 2,                  // 1 = Flagship Dossier, 2 = Selected Build
-  order: 4,                 // Controls display order
+  order: 5,                 // Controls display order
   featuredOnHome: false,     // Shows as one of the 3 big cards on Home
   category: 'CULTURE',
   tag: '#CULTURE',
@@ -29,7 +29,7 @@ export function Content() {
         heading="Project Description"
         img={`${BASE}images/student-exchange.jpeg`}
         schematicType="build"
-        caption="FIG 1.2 // arrival at Taoyuan international airport"
+        caption="FIG 6.1 // arrival at Taoyuan international airport"
         contain
       >
         <p>

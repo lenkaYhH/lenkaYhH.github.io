@@ -41,7 +41,7 @@ export function Content() {
         heading="My role in the team"
         img={`${BASE}images/ITRC-CAD-nosecone.jpeg`}
         schematicType="build"
-        caption="FIG 1.2 // Section view, nose cone"
+        caption="FIG 4.1 // Section view, nose cone"
         contain
       >
         <p>
@@ -55,7 +55,7 @@ export function Content() {
         heading="Assembly model"
         img={`${BASE}images/ITRC-aircraft-CAD.jpeg`}
         schematicType="build"
-        caption="FIG 1.2 // CAD assembly of main aircraft structures"
+        caption="FIG 4.2 // CAD assembly of main aircraft structures"
         contain
       >
         <p>

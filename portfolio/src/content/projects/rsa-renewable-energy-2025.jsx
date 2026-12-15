@@ -29,7 +29,7 @@ export function Content() {
         heading="Project Description"
         img={`${BASE}images/rsa-renewable-final-robot.jpeg`}
         schematicType="build"
-        caption="FIG 1.2 // Car"
+        caption="FIG 3.1 // Car"
         contain
       >
         <p>
@@ -42,7 +42,7 @@ export function Content() {
         heading="My role"
         img={`${BASE}images/rsa-renewable-testing-software.jpeg`}
         schematicType="build"
-        caption="FIG 1.2 // Testing serial communications with LED ring"
+        caption="FIG 3.2 // Testing serial communications with LED ring"
         contain
       >
         <p>

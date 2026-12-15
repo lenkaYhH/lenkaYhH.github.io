@@ -7,12 +7,12 @@ import { TopNav, FigureBox } from '../components/SpecBlocks';
 const TAGS = [
   'ALL',
   '#AEROSPACE',
-  '#HARDWARE',
-  '#EMBEDDED',
-  '#ALGORITHMS',
+  '#BUILD',
+  '#COMPETITION',
   '#RESEARCH',
   '#LEADERSHIP',
   '#CREATIVE',
+  '#SOFTWARE'
 ];
 
 export default function AllProjectsPage() {
@@ -69,7 +69,7 @@ export default function AllProjectsPage() {
                   onClick={() => scrollToSection('tier-02')}
                   className="hover:text-[#0F4C81] block text-left cursor-pointer"
                 >
-                  02 // SMALLER BUILDS
+                  02 // SMALLER PROJECTS
                 </button>
               </li>
               <li>
@@ -180,7 +180,7 @@ export default function AllProjectsPage() {
           <section id="tier-02" className="scroll-mt-24 mb-20">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#111111] pb-2 mb-8">
               <h2 className="font-mono-spec text-xs sm:text-sm font-semibold uppercase tracking-widest">
-                02 // SMALLER BUILDS
+                02 // SMALLER BUILDS & NON-STEM PROJECTS
               </h2>
               <span className="font-mono-spec text-[11px] text-[#525252]">
                 PROTOTYPES & HACKATHONS

@@ -29,7 +29,7 @@ export function Content() {
         heading="Project Description"
         img={`${BASE}images/hackahealth-system.jpeg`}
         schematicType="build"
-        caption="FIG 1.2 // Prototype "
+        caption="FIG 2.1 // Prototype "
         contain
       >
         <p>
@@ -42,7 +42,7 @@ export function Content() {
         heading="Our solution"
         img={`${BASE}images/hackahealth-side-hook.jpeg`}
         schematicType="build"
-        caption="FIG 1.2 // Side Hook "
+        caption="FIG 2.2 // Side Hook "
         contain
       >
         <p>
