@@ -47,7 +47,7 @@ export function Content() {
         </p>
         <p>
           Joining in March 2026, I began as a Bitflip Payload Software Engineer where I implemented higher-level functions in Python to interface with the Payload Manager. 
-          Beyond software, I conducted week-long thermal vacuum testing (TVAC) at European Space Agency's Cubsat Support Facility (CSF) in Belgium, and follow-up testing for Non-Conformance Reports. 
+          Beyond software, I conducted week-long thermal vacuum testing (TVAC) at European Space Agency's CubSat Support Facility (CSF) in Belgium, and follow-up testing for Non-Conformance Reports. 
           Following qualification, I transitioned from software to Bitflip Payload Lead Engineer, where I now coordinate directly with European Space Agency (ESA) FYS! team and assemble the Bitflip Flight Model ahead of our planned early 2028 launch.
         </p>
       </SplitBlock>
@@ -68,7 +68,7 @@ export function Content() {
 
       <CalloutBox title="CURRENT PROGRESS">
         <p>
-          Assembling Bitflip Payload's Flight Model, which entails assembling an exact replicate of the previous Qualification Mode. This includes soldering SMD components with a reflow oven.  
+          Assembling Bitflip Payload's Flight Model, which entails assembling an exact replicate of the previous Qualification Model. This includes soldering SMD components with a reflow oven.  
         </p>
       </CalloutBox>
     </>

@@ -72,8 +72,8 @@ export const ARCHIVE_LEDGER = [
     year: '2025',
     title: 'Modelling the surface area of an A350 fuselage',
     domain: '#RESEARCH',
-    context: 'Independent Math Research Paper - IB Diploma Programme, Math Internal Assesment',
-    outcome: 'Extracted datapoins of fuselage curvature from Airbus A350 blueprint image files. Fitted polynomal lines of best fit through the curvature, and rotating the polynomial functions about an axis to obtain the surface area through numerical integration. ',
+    context: 'Independent Math Research Paper - IB Diploma Programme, Math Internal Assessment',
+    outcome: 'Extracted datapoints of fuselage curvature from Airbus A350 blueprint image files. Fitted polynomial lines of best fit through the curvature, and rotating the polynomial functions about an axis to obtain the surface area through numerical integration. ',
   },
   {
     year: '2024',

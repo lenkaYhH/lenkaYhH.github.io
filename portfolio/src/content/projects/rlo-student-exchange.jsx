@@ -34,15 +34,15 @@ export function Content() {
       >
         <p>
           In late 2023, under the approval of my high-school school staff, I signed up our school to find an exchange partner school in Taiwan. I was then involved in a series of meetings with Taiwanese teachers, where we hosted online sessions and students could present various themes related to their own culture to each other.
-          Becaus the online exchange was such a success, we began fundraising to fund a week-long trip in Taiwan. 
+          Because the online exchange was such a success, we began fundraising to fund a week-long trip in Taiwan. 
           <br></br>
           In Oct 2024, 15 students from RLO visited Taiwan, each living with their own Taiwanese buddy in local households. The cultural exchange consisted of museums, touristic places, as well as local experiences such as attending high-school classes alongside the Taiwanese students. 
-          April 2025, the Taiwanese students paid a return visit to the Netherlands. The entire programme in the Netherlands was planned and designed by students: including museum visits, canoing, getting guided information about studying in the Netherlands (including a presentation at Leiden University), and more.  
+          April 2025, the Taiwanese students paid a return visit to the Netherlands. The entire programme in the Netherlands was planned and designed by students: including museum visits, canoeing, getting guided information about studying in the Netherlands (including a presentation at Leiden University), and more.  
         </p>
       </SplitBlock>
       
 
-      <CalloutBox title="Huge success!!">
+      <CalloutBox title="Impact & Outcome">
         <p>
           Now, many years later, many Taiwanese students have chosen to study in Europe and Dutch students have travelled again to Taiwan. A few of us are even still in contact with our exchange buddies!
         </p>

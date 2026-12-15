@@ -33,7 +33,7 @@ export function Content() {
         contain
       >
         <p>
-          Our challenger, Nynke, has a muscular disease which resulted in deteorating muscle strengths, so we aim to design something that helps her put on a poncho. 
+          Our challenger, Nynke, has a muscular disease which resulted in deteriorating muscle strengths, so we aim to design something that helps her put on a poncho. 
           As our challenger sits in a wheelchair and does not have sufficient strength to pull clothes over her own head, the main bottleneck remain in getting the collar through her head without causing excess discomfort. 
         </p>
       </SplitBlock>
@@ -47,8 +47,8 @@ export function Content() {
       >
         <p>
           Our solution: our challenger already uses a Max Twin hoist to support herself in going to bed. Therefore, we designed a frame that attaches to her hoist, so when she sits in her wheelchair under the hoist, the hoist can lift the rolled-up poncho above her head via its existing controls. 
-          The poncho's collar was widened in order to assist in getting the collar through the neck. We sewed in magets into the poncho, to faciliate closing the collar and for the frame (which is equipped with electromagmets) to hold the poncho and release it onto the challenger's head when deployed. 
-          I was the manufacturing person of the team, where I designed and lasercut all the pieces based on our group's ideas. One of my designs were the detachable hooks, allowing the frame to be removed and attached whist ensuring the hooks do not easily fall off. The hooks could also be folded and rotated inwards upon detachment, allowing for easy storage of the overall frame. 
+          The poncho's collar was widened in order to assist in getting the collar through the neck. We sewed in magnets into the poncho, to faciliate closing the collar and for the frame (which is equipped with electromagnets) to hold the poncho and release it onto the challenger's head when deployed. 
+          I was the manufacturing person of the team, where I designed and lasercut all the pieces based on our group's ideas. One of my designs were the detachable hooks, allowing the frame to be removed and attached whilst ensuring the hooks do not easily fall off. The hooks could also be folded and rotated inwards upon detachment, allowing for easy storage of the overall frame. 
         </p>
       </SplitBlock>
 
