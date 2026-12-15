@@ -18,6 +18,13 @@ const TAGS = [
 export default function AllProjectsPage() {
   const [selectedTag, setSelectedTag] = useState('ALL');
 
+  const scrollToSection = (id) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   const filteredBuilds =
     selectedTag === 'ALL'
       ? SELECTED_BUILDS
@@ -48,24 +55,40 @@ export default function AllProjectsPage() {
             </div>
             <ul className="space-y-2 font-mono-spec text-xs border-b border-[#D4D4D0] pb-4 mb-4">
               <li>
-                <a href="#tier-01" className="hover:text-[#0F4C81] block">
+                <button
+                  type="button"
+                  onClick={() => scrollToSection('tier-01')}
+                  className="hover:text-[#0F4C81] block text-left cursor-pointer"
+                >
                   01 // FEATURED
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#tier-02" className="hover:text-[#0F4C81] block">
+                <button
+                  type="button"
+                  onClick={() => scrollToSection('tier-02')}
+                  className="hover:text-[#0F4C81] block text-left cursor-pointer"
+                >
                   02 // SMALLER BUILDS
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#tier-03" className="hover:text-[#0F4C81] block">
+                <button
+                  type="button"
+                  onClick={() => scrollToSection('tier-03')}
+                  className="hover:text-[#0F4C81] block text-left cursor-pointer"
+                >
                   03 // HONOURS & AWARDS
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#tier-04" className="hover:text-[#0F4C81] block">
+                <button
+                  type="button"
+                  onClick={() => scrollToSection('tier-04')}
+                  className="hover:text-[#0F4C81] block text-left cursor-pointer"
+                >
                   04 // EXPERIMENTS & ARCHIVE
-                </a>
+                </button>
               </li>
             </ul>
 

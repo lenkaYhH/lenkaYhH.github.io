@@ -47,7 +47,7 @@ export function Content() {
         <p>
           My role was in CAD design for a 3D printed PET-G nosecone to hold the motor, and a square-fuselage that facilitated the ease of attaching and detaching the battery. 
           Optimisations: small thickness nosecone to reduce weight. Fuselage with cut-outs to reduce weight and facilitate removal of batteries.
-          Our wing used the airfoil commonly used in gliders, and was made with plywood spars, balsa ribs, and heatshrink cover as its skin.
+          Our wing used an airfoil commonly used in gliders, and was made with plywood spars, balsa ribs, and heatshrink cover as its skin.
         </p>
       </SplitBlock>
 
