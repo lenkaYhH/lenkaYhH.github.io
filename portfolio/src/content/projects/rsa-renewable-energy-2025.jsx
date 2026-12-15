@@ -4,7 +4,7 @@ import { MetricsStrip, SplitBlock, FigureGrid, CalloutBox } from '../../componen
 const BASE = import.meta.env.BASE_URL;
 
 export const meta = {
-  slug: 'rsa-renewable-2026',
+  slug: 'rsa-renewable-2025',
   tier: 2,                  // 1 = Flagship Dossier, 2 = Selected Build
   order: 2,                 // Controls display order
   featuredOnHome: true,     // Shows as one of the 3 big cards on Home
