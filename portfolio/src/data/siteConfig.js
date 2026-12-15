@@ -48,7 +48,7 @@ export const ARCHIVE_LEDGER = [
   {
     year: '2025/present',
     title: 'VSV Leonardo da Vinci — Script Committee',
-    domain: '#LEADERSHIP',
+    domain: '#SOFTWARE',
     context: 'TU Delft Aerospace Faculty Society, \'VSV\' Leonardo da Vinci',
     outcome: 'Maintaining Laravel/PHP for TU Delft Aerospace Student Association (VSV) website',
   },
