@@ -24,15 +24,19 @@
     background-color: var(--bg-paper);
     color: var(--ink-primary);
     overflow-x: hidden;
-  }
-}
+    font-family: 'IBM Plex Sans', sans-serif;
 
-.font-mono-spec {
-  font-family: 'JetBrains Mono', monospace;
+  }
 }
 
 .font-display-spec {
   font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-mono-spec {
+  font-family: 'IBM Plex Sans', sans-serif;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
 }
 
 /* Enforce crisp 0px ESA technical datasheet geometry */
