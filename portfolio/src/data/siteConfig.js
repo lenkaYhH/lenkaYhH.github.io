@@ -46,14 +46,14 @@ export const HONOURS = [
 
 export const ARCHIVE_LEDGER = [
   {
-    year: '2026',
+    year: '2025/present',
     title: 'VSV Leonardo da Vinci — Script Committee',
     domain: '#LEADERSHIP',
     context: 'TU Delft Aerospace Faculty Society, \'VSV\' Leonardo da Vinci',
     outcome: 'Maintaining Laravel/PHP for TU Delft Aerospace Student Association (VSV) website',
   },
   {
-    year: '2026',
+    year: '2025/26',
     title: 'VSV Leonardo da Vinci — Educational Committees',
     domain: '#LEADERSHIP',
     context: 'TU Delft Aerospace Faculty Society, \'VSV\' Leonardo da Vinci',
