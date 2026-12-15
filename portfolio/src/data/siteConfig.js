@@ -11,7 +11,7 @@ export const PROFILE = {
   intro:
     'Hi! I am an Aerospace Engineering student at TU Delft who enjoys working in interdisciplinary fields alongside a diverse, fast-paced engineering team. I am currently busy in Da Vinci Satellite, and I am excited to explore possibilities of combining embedded systems, algorithms, aerospace, and robotics!',
   links: {
-    cv: `${BASE}public/CV_Public.pdf`,
+    cv: `${BASE}CV_Public.pdf`,
     linkedin: 'https://www.linkedin.com/in/lenka-huang-0bb3a5393',
     github: 'https://github.com/lenkayhh',
   },
