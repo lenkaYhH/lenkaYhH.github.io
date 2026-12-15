@@ -5,10 +5,10 @@ const BASE = import.meta.env.BASE_URL;
 
 export const meta = {
   slug: 'bitflip-payload',
-  tier: 1,                  // 1 = Flagship Dossier, 2 = Selected Build
-  order: 1,                 // Controls display order
-  featuredOnHome: true,     // Shows as one of the 3 big cards on Home
-  category: 'SPACE SYSTEMS & EMBEDDED',
+  tier: 1,                  
+  order: 1,                 
+  featuredOnHome: true,     
+  category: 'FLIGHT HARDWARE',
   tag: '#AEROSPACE',
   title: 'Da Vinci Satellite — Bitflip Payload',
   role: 'Bitflip Payload Lead Engineer (prev. Bitflip Payload Software Engineer)',

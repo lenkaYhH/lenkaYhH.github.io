@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { PROFILE } from '../data/siteConfig';
+import { PROFILE, EDUCATION, SKILLS } from '../data/siteConfig';
 import { ALL_PROJECTS } from '../data/projectsIndex';
 import { TopNav, FigureBox } from '../components/SpecBlocks';
 
@@ -145,6 +145,56 @@ export default function HomePage() {
             >
               ALL PROJECTS →
             </Link>
+          </div>
+        </section>
+
+        <section className="mt-16 pt-10 border-t border-[#111111]">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
+            <div className="md:col-span-5">
+              <h2 className="font-mono-spec text-xs font-semibold uppercase tracking-widest text-[#111111] border-b border-[#D4D4D0] pb-2 mb-5">
+                EDUCATION
+              </h2>
+              <div className="space-y-5">
+                {EDUCATION.map((edu) => (
+                  <div key={edu.degree}>
+                    <div className="font-mono-spec text-[11px] text-[#0F4C81] font-semibold">
+                      {edu.period}
+                    </div>
+                    <div className="font-display-spec text-base font-bold text-[#111111]">
+                      {edu.degree}
+                    </div>
+                    <div className="font-mono-spec text-xs text-[#525252] mb-1">
+                      {edu.institution}
+                    </div>
+                    <p className="text-xs text-[#333333] leading-relaxed">{edu.detail}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="md:col-span-7">
+              <h2 className="font-mono-spec text-xs font-semibold uppercase tracking-widest text-[#111111] border-b border-[#D4D4D0] pb-2 mb-5">
+                TECHNICAL STACK & LANGUAGES
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                {SKILLS.map((group) => (
+                  <div key={group.category}>
+                    <div className="font-mono-spec text-[11px] uppercase tracking-wider text-[#525252] mb-2">
+                      {group.category}
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {group.items.map((skill) => (
+                        <span
+                          key={skill}
+                          className="font-mono-spec text-[11px] px-2 py-0.5 border border-[#D4D4D0] bg-[#F8F8F6] text-[#111111]"
+                        >
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
       </main>

@@ -17,7 +17,6 @@ export const PROFILE = {
   },
 };
 
-// 2. TIER 03: HONOURS & EXTERNAL RECOGNITION (Shown on AllProjectsPage)
 export const HONOURS = [
   {
     year: '2025–2026',
@@ -45,28 +44,27 @@ export const HONOURS = [
   },
 ];
 
-// 3. TIER 04: THE LAB & ARCHIVE (Small experiments, failed pitches, non-engineering highlights)
 export const ARCHIVE_LEDGER = [
   {
     year: '2026',
     title: 'VSV Leonardo da Vinci — Script Committee',
     domain: '#LEADERSHIP',
-    context: 'TU Delft Aerospace Faculty Society',
+    context: 'TU Delft Aerospace Faculty Society, \'VSV\' Leonardo da Vinci',
     outcome: 'Maintaining Laravel/PHP for TU Delft Aerospace Student Association (VSV) website',
   },
   {
     year: '2026',
-    title: 'VSV Leonardo da Vinci — Educational Committees',
+    title: 'VSV Leonardo da Vinci — Educational Committees, \'VSV\' Leonardo da Vinci',
     domain: '#LEADERSHIP',
     context: 'TU Delft Aerospace Faculty Society',
     outcome: 'Secretary of Education Committee under VSV Leonardo da Vinci. Organised Parent\'s Day for aerospace parents to experience studying aerospace for a day.',
   },
   {
     year: '2025',
-    title: 'Airbus Fly Your Idea Challenge',
+    title: 'Airbus Fly Your Idea Challenge (archived)',
     domain: '#AEROSPACE',
     context: 'Aerospace Design Challenge',
-    outcome: 'Early-stage aviation project proposal on aircraft communication systems and its security (archived).',
+    outcome: 'Early-stage aviation project proposal on aircraft communication systems and its security.',
   },
   {
     year: '2025',
@@ -102,5 +100,35 @@ export const ARCHIVE_LEDGER = [
     domain: '#ALGORITHMS',
     context: 'Independent Online Coursework',
     outcome: 'Completed lectures and assignments on logic theory, basic graph theory, probability, and basic image classification.',
+  },
+];
+
+export const EDUCATION = [
+  {
+    period: '2025 — 2028 (Expected)',
+    degree: 'BSc Aerospace Engineering',
+    institution: 'Delft University of Technology (TU Delft)',
+    detail: 'Coursework in Engineering Calculus and Linear Algebra, Structural Mechanics, Aerodynamics, Systems Engineering',
+  },
+  {
+    period: '2023 — 2025',
+    degree: 'International Baccalaureate (IB) Diploma',
+    institution: 'Het Rijnlands Lyceum Oegstgeest',
+    detail: 'HL Physics, Mathematics AA, Chemistry, French B; Extended Essay in Physics, on Exoplanet Transmission Spectroscopy',
+  },
+];
+
+export const SKILLS = [
+  {
+    category: 'SOFTWARE & EMBEDDED',
+    items: ['C++', 'Python', 'Git', 'JS/HTML/CSS', 'PHP/Laravel', 'Arduino/ESP32/Raspberry Pi', 'I2C / UART / Serial', 'LaTeX'],
+  },
+  {
+    category: 'CAD, MANUFACTURING',
+    items: ['OnShape / 3DExperience CATIA', 'Laser Cutting', '3D Printing', 'SMD Reflow Soldering'],
+  },
+  {
+    category: 'SPOKEN LANGUAGES',
+    items: ['English (Fluent)', 'Mandarin Chinese (Native)', 'Dutch (Conversational / B1–B2)', 'French (DELF B2, obtained in 2025)'],
   },
 ];
