@@ -54,9 +54,9 @@ export const ARCHIVE_LEDGER = [
   },
   {
     year: '2026',
-    title: 'VSV Leonardo da Vinci — Educational Committees, \'VSV\' Leonardo da Vinci',
+    title: 'VSV Leonardo da Vinci — Educational Committees',
     domain: '#LEADERSHIP',
-    context: 'TU Delft Aerospace Faculty Society',
+    context: 'TU Delft Aerospace Faculty Society, \'VSV\' Leonardo da Vinci',
     outcome: 'Secretary of Education Committee under VSV Leonardo da Vinci. Organised Parent\'s Day for aerospace parents to experience studying aerospace for a day.',
   },
   {
